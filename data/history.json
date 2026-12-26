@@ -1,46 +1,5 @@
 [
   {
-    "date": "2026-08-21T21:28:14Z",
-    "total": 99,
-    "strong_buy": 15,
-    "buy": 40,
-    "hold": 27,
-    "sell": 15,
-    "strong_sell": 1,
-    "top_buys": [
-      {
-        "symbol": "MU",
-        "market": "NASDAQ",
-        "score": 98,
-        "sector": "Technology"
-      },
-      {
-        "symbol": "NVDA",
-        "market": "NASDAQ",
-        "score": 90,
-        "sector": "Technology"
-      },
-      {
-        "symbol": "GOOGL",
-        "market": "NASDAQ",
-        "score": 86,
-        "sector": "Communication Services"
-      },
-      {
-        "symbol": "MSFT",
-        "market": "NASDAQ",
-        "score": 83,
-        "sector": "Technology"
-      },
-      {
-        "symbol": "AMZN",
-        "market": "NASDAQ",
-        "score": 83,
-        "sector": "Consumer Cyclical"
-      }
-    ]
-  },
-  {
     "date": "2026-08-24T21:33:06Z",
     "total": 99,
     "strong_buy": 16,
@@ -3653,6 +3612,47 @@
     "total": 99,
     "strong_buy": 30,
     "buy": 31,
+    "hold": 29,
+    "sell": 7,
+    "strong_sell": 2,
+    "top_buys": [
+      {
+        "symbol": "MU",
+        "market": "NASDAQ",
+        "score": 97,
+        "sector": "Technology"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "NASDAQ",
+        "score": 95,
+        "sector": "Technology"
+      },
+      {
+        "symbol": "AMAT",
+        "market": "NASDAQ",
+        "score": 88,
+        "sector": "Technology"
+      },
+      {
+        "symbol": "MSFT",
+        "market": "NASDAQ",
+        "score": 87,
+        "sector": "Technology"
+      },
+      {
+        "symbol": "LRCX",
+        "market": "NASDAQ",
+        "score": 86,
+        "sector": "Technology"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26T00:59:12Z",
+    "total": 99,
+    "strong_buy": 31,
+    "buy": 30,
     "hold": 29,
     "sell": 7,
     "strong_sell": 2,
